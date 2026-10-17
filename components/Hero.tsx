@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, Building2, Download } from "lucide-react";
 import profile from "@/data/profile.json";
 import { assetUrl } from "@/lib/assetUrl";
 import heroPhoto from "../public/images/amirreza.jpeg";
@@ -66,27 +66,42 @@ export default function Hero() {
           transition={{ delay: 0.5 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8"
         >
-          <Link 
+          <Link
+            href="/tower"
+            className="group px-8 py-3 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all hover:scale-105 flex items-center gap-2"
+          >
+            <Building2 size={18} aria-hidden /> Enter the CV Tower
+            <ArrowRight size={18} className="transition-transform group-hover:translate-x-0.5" aria-hidden />
+          </Link>
+          <Link
             href="/projects"
             className="px-8 py-3 rounded-full bg-black text-white dark:bg-white dark:text-black font-medium hover:bg-gray-800 dark:hover:bg-gray-200 transition-all hover:scale-105 flex items-center gap-2"
           >
-            View Projects <ArrowRight size={18} />
+            View Projects
           </Link>
-          <Link 
+          <Link
             href="/about"
             className="px-8 py-3 rounded-full border border-black/15 bg-white text-gray-900 font-semibold shadow-sm hover:bg-gray-50 dark:border-white/10 dark:bg-white/10 dark:text-white dark:shadow-none dark:backdrop-blur-sm dark:hover:bg-white/15 transition-all hover:scale-105"
           >
             About Me
           </Link>
-          {"cv" in profile && typeof profile.cv === "string" && (
-            <a
-              href={assetUrl(profile.cv)}
-              download="Amirreza-Alasti-CV.pdf"
-              className="px-8 py-3 rounded-full border border-black/15 bg-white text-gray-900 font-semibold shadow-sm hover:bg-gray-50 dark:border-white/10 dark:bg-white/10 dark:text-white dark:shadow-none dark:backdrop-blur-sm dark:hover:bg-white/15 transition-all hover:scale-105 flex items-center gap-2"
-            >
-              Download CV <Download size={18} />
-            </a>
-          )}
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.6 }}
+          className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-gray-400"
+        >
+          <Download size={16} aria-hidden />
+          Download CV:
+          <a href={assetUrl(profile.cv.en)} download className="text-blue-800 hover:underline dark:text-blue-400">
+            English
+          </a>
+          <span aria-hidden>·</span>
+          <a href={assetUrl(profile.cv.de)} download className="text-blue-800 hover:underline dark:text-blue-400">
+            Deutsch
+          </a>
         </motion.div>
       </motion.div>
     </section>

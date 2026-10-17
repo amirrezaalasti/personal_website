@@ -230,7 +230,7 @@ export function buildKnowledgeGraph(input: {
     const short = pub.title.length > 48 ? `${pub.title.slice(0, 46)}…` : pub.title;
     nodes.push({ id, name: short, val: 7, group: "publication" });
     links.push({ source: ME, target: id });
-    const plinks: NodeLink[] = [{ label: pub.linkLabel ?? "Link", url: pub.link }];
+    const plinks: NodeLink[] = pub.link ? [{ label: pub.linkLabel ?? "Link", url: pub.link }] : [];
     if ("extraLinks" in pub && Array.isArray(pub.extraLinks)) {
       pub.extraLinks.forEach((ex: { label: string; url: string }) => plinks.push({ label: ex.label, url: ex.url }));
     }
@@ -239,7 +239,8 @@ export function buildKnowledgeGraph(input: {
       category: "publication",
       title: pub.title,
       subtitle: `${pub.venue} · ${pub.year}`,
-      links: plinks,
+      body: pub.authors || undefined,
+      links: plinks.length ? plinks : undefined,
     };
     exploreItems.push({ id, title: pub.title, category: "publication" });
   });

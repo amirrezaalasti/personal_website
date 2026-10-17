@@ -2,12 +2,11 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Menu, X, Github, Linkedin, Download } from "lucide-react";
+import { Menu, X, Github, Linkedin, Download, Building2 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import ThemeToggle from "@/components/ThemeToggle";
 import profile from "@/data/profile.json";
 import { assetUrl } from "@/lib/assetUrl";
-
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -15,6 +14,22 @@ const navItems = [
   { name: "Projects", href: "/projects" },
   { name: "News", href: "/news" },
 ];
+
+const cvLinkClass =
+  "text-xs font-bold text-gray-700 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors";
+
+function TowerLink({ onClick }: { onClick?: () => void }) {
+  return (
+    <Link
+      href="/tower"
+      onClick={onClick}
+      className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 px-3.5 py-1.5 text-sm font-bold text-white shadow-md shadow-blue-500/20 hover:shadow-blue-500/40 hover:scale-[1.03] transition-all"
+    >
+      <Building2 size={16} aria-hidden />
+      CV Tower
+    </Link>
+  );
+}
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,17 +55,18 @@ export default function Navbar() {
               {item.name}
             </Link>
           ))}
+          <TowerLink />
           <div className="flex items-center space-x-3 ml-4 border-l border-gray-200 dark:border-white/10 pl-4">
-            {"cv" in profile && typeof profile.cv === "string" && (
-              <a
-                href={assetUrl(profile.cv)}
-                download="Amirreza-Alasti-CV.pdf"
-                className="text-gray-700 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors"
-                title="Download CV"
-              >
-                <Download size={20} />
+            <div className="flex items-center gap-1.5" title="Download CV">
+              <Download size={18} className="text-gray-700 dark:text-gray-400" aria-hidden />
+              <a href={assetUrl(profile.cv.en)} download className={cvLinkClass} aria-label="Download CV (English)">
+                EN
               </a>
-            )}
+              <span className="text-xs text-gray-400 dark:text-gray-600">/</span>
+              <a href={assetUrl(profile.cv.de)} download className={cvLinkClass} aria-label="Lebenslauf herunterladen (Deutsch)">
+                DE
+              </a>
+            </div>
             <ThemeToggle />
             <a href="https://github.com/amirrezaalasti" target="_blank" rel="noopener noreferrer" className="text-gray-700 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">
               <Github size={20} />
@@ -92,17 +108,17 @@ export default function Navbar() {
                 {item.name}
               </Link>
             ))}
+            <div>
+              <TowerLink onClick={() => setIsOpen(false)} />
+            </div>
             <div className="flex items-center space-x-4 pt-4 border-t border-black/10 dark:border-white/10">
-              {"cv" in profile && typeof profile.cv === "string" && (
-                <a
-                  href={assetUrl(profile.cv)}
-                  download="Amirreza-Alasti-CV.pdf"
-                  className="text-gray-700 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors flex items-center gap-2 text-sm font-bold"
-                >
-                  <Download size={20} />
-                  Download CV
-                </a>
-              )}
+              <span className="flex items-center gap-2 text-sm font-bold text-gray-700 dark:text-gray-400">
+                <Download size={20} aria-hidden />
+                CV
+                <a href={assetUrl(profile.cv.en)} download className="hover:text-black dark:hover:text-white">EN</a>
+                <span className="text-gray-400 dark:text-gray-600">/</span>
+                <a href={assetUrl(profile.cv.de)} download className="hover:text-black dark:hover:text-white">DE</a>
+              </span>
               <a href="https://github.com/amirrezaalasti" target="_blank" rel="noopener noreferrer" className="text-gray-700 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors">
                 <Github size={20} />
               </a>

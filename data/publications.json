@@ -1,8 +1,57 @@
 [
     {
-        "title": "Learning to Play Blackjack: A Curriculum Learning Perspective",
+        "title": "WCI: The Web Context Interface",
+        "authors": "A. Alasti, N. Ghandeharioun, O. Karras",
         "year": "2026",
-        "venue": "International Conference on Distributed Artificial Intelligence (DAI 2025), oral presentation · Nov 21, 2025 · arXiv:2604.00076",
+        "short": "CIKM'26",
+        "venue": "ACM International Conference on Information and Knowledge Management (CIKM 2026) · Accepted",
+        "link": "",
+        "extraLinks": []
+    },
+    {
+        "title": "From PDFs to Structured and FAIR Knowledge: Organizing NLP4RE ID Cards in the Open Research Knowledge Graph",
+        "authors": "A. Alasti, L. John, O. Karras",
+        "year": "2026",
+        "short": "REFSQ'26",
+        "venue": "Joint Proceedings of REFSQ-2026 Workshops (NLP4RE) · CEUR-WS Vol-4208",
+        "link": "https://ceur-ws.org/Vol-4208/nlp4re-short4.pdf",
+        "linkLabel": "Paper",
+        "extraLinks": [
+            {
+                "label": "Repository",
+                "url": "https://github.com/amirrezaalasti/NLP4RE-IDCard-Processor"
+            },
+            {
+                "label": "Workshop",
+                "url": "https://nlp4re.github.io/2026/"
+            }
+        ]
+    },
+    {
+        "title": "EmpiRE-Compass: A Neuro-Symbolic Dashboard for Sustainable and Dynamic Knowledge Exploration, Synthesis, and Reuse",
+        "authors": "O. Karras, A. Alasti, L. John, S. Aggarwal, Y. Celik",
+        "year": "2026",
+        "short": "arXiv'26",
+        "venue": "arXiv:2602.22276 · REFSQ 2026 Best Posters and Tools Award",
+        "link": "https://arxiv.org/abs/2602.22276",
+        "linkLabel": "arXiv",
+        "extraLinks": [
+            {
+                "label": "Dashboard",
+                "url": "https://empire-compass.tib.eu/R186491/"
+            },
+            {
+                "label": "Award",
+                "url": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/overlay/Honor/1006972204/treasury/?profileId=ACoAADDXabABVjIzcvJGHWfjOeN_hqDtEqO_YL0&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BHEGFNQ4CTI2QzeDRuigpAg%3D%3D"
+            }
+        ]
+    },
+    {
+        "title": "Learning to Play Blackjack: A Curriculum Learning Perspective",
+        "authors": "A. Alasti, E. Erdal, Y. Celik, T. Eimer",
+        "year": "2025",
+        "short": "DAI'25",
+        "venue": "International Conference on Distributed Artificial Intelligence (DAI 2025), London · Oral presentation",
         "link": "https://arxiv.org/abs/2604.00076",
         "linkLabel": "arXiv",
         "extraLinks": [
@@ -13,55 +62,32 @@
         ]
     },
     {
-        "title": "EmpiRE-Compass: A Neuro-Symbolic Dashboard for Sustainable and Dynamic Knowledge Exploration, Synthesis, and Reuse",
-        "year": "2026",
-        "venue": "32nd International Working Conference on Requirements Engineering: Foundations for Software Quality (REFSQ 2026) · Best Posters and Tools Award · Feb 25, 2026",
-        "link": "https://arxiv.org/abs/2602.22276",
-        "linkLabel": "arXiv",
-        "extraLinks": [
-            {
-                "label": "Dashboard",
-                "url": "https://empire-compass.tib.eu/R186491/team"
-            },
-            {
-                "label": "Google Scholar",
-                "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cEH7bAgAAAAJ&citation_for_view=cEH7bAgAAAAJ:9yKSN-GCB0IC"
-            },
-            {
-                "label": "Award",
-                "url": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/overlay/Honor/1006972204/treasury/?profileId=ACoAADDXabABVjIzcvJGHWfjOeN_hqDtEqO_YL0&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BHEGFNQ4CTI2QzeDRuigpAg%3D%3D"
-            }
-        ]
-    },
-    {
-        "title": "From PDFs to Structured and FAIR Knowledge: Organizing NLP4RE ID Cards in the Open Research Knowledge Graph — A Pipeline and Dashboard Integration for Improved Access and Reuse of NLP4RE Knowledge",
-        "year": "2026",
-        "venue": "NLP4RE Workshop · Mar 26, 2026",
-        "link": "https://ceur-ws.org/Vol-4208/nlp4re-short4.pdf",
-        "linkLabel": "Paper",
-        "extraLinks": [
-            {
-                "label": "Repository",
-                "url": "https://github.com/amirrezaalasti/NLP4RE-IDCard-Processor"
-            }
-        ]
-    },
-    {
         "title": "OntoAligner: A Comprehensive Modular and Robust Python Toolkit for Ontology Alignment",
+        "authors": "",
         "year": "2025",
-        "venue": "arXiv preprint / TIB",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cEH7bAgAAAAJ&citation_for_view=cEH7bAgAAAAJ:u5HHmVD_uO8C"
+        "short": "ESWC'25",
+        "venue": "Extended Semantic Web Conference (ESWC 2025) · Best Resource Paper Award",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cEH7bAgAAAAJ&citation_for_view=cEH7bAgAAAAJ:u5HHmVD_uO8C",
+        "linkLabel": "Google Scholar",
+        "extraLinks": [
+            {
+                "label": "Code",
+                "url": "https://github.com/sciknoworg/OntoAligner"
+            }
+        ]
     },
     {
-        "title": "Towards AI-Supported Research: a Vision of the TIB AIssistant",
+        "title": "Towards AI-Supported Research: A Vision of the TIB AIssistant",
+        "authors": "S. Auer, A. Oelen, M. Y. Jaradeh, M. Khalid, F. Keya, S. K. Gaddipati, J. D'Souza, …, A. Alasti, et al.",
         "year": "2025",
-        "venue": "arXiv:2512.16447 (cs.AI) · submitted Dec 18, 2025 · TIB Hannover",
+        "short": "arXiv'25",
+        "venue": "arXiv:2512.16447 (cs.AI) · TIB Hannover",
         "link": "https://arxiv.org/abs/2512.16447",
         "linkLabel": "arXiv",
         "extraLinks": [
             {
-                "label": "Google Scholar",
-                "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cEH7bAgAAAAJ&citation_for_view=cEH7bAgAAAAJ:d1gkVwhDpl0C"
+                "label": "AIssistant",
+                "url": "https://aissistant.tib.eu/"
             }
         ]
     }

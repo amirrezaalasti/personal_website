@@ -1,5 +1,20 @@
 [
     {
+        "date": "2026-10-01",
+        "title": "Next chapter: Ph.D. at the L3S Research Center",
+        "content": "Starting in December 2026, I will pursue a Ph.D. on agentic AI systems at the L3S Research Center, Leibniz University Hannover, supervised by Prof. Dr. Sören Auer. First project: SciJEPA, JEPA embeddings for scientific knowledge graphs."
+    },
+    {
+        "date": "2026-10-01",
+        "title": "M.Sc. completed with overall grade 1.0",
+        "content": "Finished my M.Sc. in Computer Engineering at Leibniz University Hannover with an overall grade of 1.0. My thesis with Volkswagen AG built an LLM web agent for multi-step workflows that reaches up to 95.9% strict success rate."
+    },
+    {
+        "date": "2026-08-01",
+        "title": "First-author paper accepted at CIKM 2026",
+        "content": "\"WCI: The Web Context Interface\" (with N. Ghandeharioun and O. Karras) was accepted at the ACM International Conference on Information and Knowledge Management (CIKM 2026)."
+    },
+    {
         "date": "2026-04-13",
         "title": "Master thesis at Volkswagen",
         "content": "Starting my master thesis at Volkswagen with the title: Supporting Multi-Step Workflows with LLM-Based Web Automation using Agentic Context Engineering and Selective Multimodal Reasoning."
@@ -11,27 +26,32 @@
     },
     {
         "date": "2026-03-18",
-        "title": "Dean's List — Leibniz Universität Hannover",
+        "title": "Dean's List — Leibniz University Hannover",
         "content": "Honored on the Dean's List of the Faculty of Electrical Engineering and Computer Science (FEI) for study year 2025."
+    },
+    {
+        "date": "2025-11-21",
+        "title": "Oral presentation at DAI 2025 in London",
+        "content": "Presented \"Learning to Play Blackjack: A Curriculum Learning Perspective\" at the International Conference on Distributed Artificial Intelligence."
     },
     {
         "date": "2025-11-01",
         "title": "Joined AI Grid",
-        "content": "Contributed as a member at AI Grid."
+        "content": "Became a member of the AI Grid, an early-career AI network."
     },
     {
         "date": "2025-10-01",
-        "title": "Started Internship at Sonova Group",
-        "content": "Excited to join Sonova Group as a Data Scientist intern in Lower Saxony, Germany."
+        "title": "Started internship at Sonova",
+        "content": "Joined Sonova in Hannover as an intern in AI-based speech signal processing, working on neural bandwidth extension of occluded in-ear speech signals."
     },
     {
         "date": "2024-11-01",
-        "title": "Joined TIB as Student Assistant",
-        "content": "Started working at TIB – Leibniz-Informationszentrum Technik und Naturwissenschaften on Data Science and Digital Libraries."
+        "title": "Joined TIB as Student Research Assistant",
+        "content": "Started working at TIB – Leibniz Information Centre for Science and Technology in the Data Science & Digital Libraries research group (IDaS)."
     },
     {
         "date": "2024-10-01",
         "title": "Started Master's Degree",
-        "content": "Began my Master's in Computer Engineering at Leibniz Universität Hannover."
+        "content": "Began my M.Sc. in Computer Engineering at Leibniz University Hannover."
     }
 ]

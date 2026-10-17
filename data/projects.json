@@ -1,32 +1,24 @@
 [
     {
-        "title": "BBDC 2026 — Detection of Age-Related Diseases",
-        "description": "Bremen Big Data Challenge 2026: winning solution (1st place, March 31, 2026). Machine learning pipeline for age-related disease detection from multimodal data.",
+        "title": "LLM Web Agent for Multi-Step Workflows",
+        "description": "Master's thesis at Volkswagen AG: an LLM web agent built on agentic context engineering (structured DOM preprocessing), knowledge-graph agent memory, cost-aware routing to vision-language models, and human-in-the-loop guardrails. Strict success rate of 69.7% to 95.9% across multiple benchmarks. Related paper: WCI — The Web Context Interface (CIKM 2026).",
         "tags": [
-            "Machine Learning",
-            "Healthcare",
-            "Challenge"
+            "LLM Agents",
+            "Web Automation",
+            "Agentic Systems"
         ],
         "links": [
             {
-                "type": "github",
-                "url": "https://github.com/amirrezaalasti/BBDC2026-Detection-of-Age-Related-Diseases"
-            },
-            {
-                "type": "website",
-                "url": "https://bbdc.csl.uni-bremen.de/wp-content/uploads/elementor/thumbs/StudentTrack_1stPlace-scaled-roemm2thkhqxlhjlzjhaw9iwduepbnzr35jhd642hs.jpg"
-            },
-            {
-                "type": "website",
-                "url": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/overlay/Honor/1090832257/treasury/?profileId=ACoAADDXabABVjIzcvJGHWfjOeN_hqDtEqO_YL0&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_media_list%3BOuGBtGUBQUi0yX4%2BhpEV2A%3D%3D"
+                "type": "paper",
+                "url": "https://repo.uni-hannover.de/bitstreams/0074b7f3-f72a-4835-9b94-e78d06717897/download"
             }
         ]
     },
     {
-        "title": "EmpiRE Compass",
-        "description": "Open Source Research Impact Dashboard. Technical Team Lead. Neuro-symbolic dashboard for sustainable literature reviews (EmpiRE-Compass). Received the Best Posters and Tools Award at REFSQ 2026.",
+        "title": "EmpiRE-Compass",
+        "description": "Neuro-symbolic dashboard for sustainable and dynamic exploration of research knowledge. Technical team lead of 5 students. Received the Best Posters and Tools Award at REFSQ 2026.",
         "tags": [
-            "Data Science",
+            "Knowledge Graphs",
             "Dashboard",
             "Open Source"
         ],
@@ -37,7 +29,7 @@
             },
             {
                 "type": "website",
-                "url": "https://empire-compass.tib.eu/R186491/team"
+                "url": "https://empire-compass.tib.eu/R186491/"
             },
             {
                 "type": "github",
@@ -50,8 +42,46 @@
         ]
     },
     {
+        "title": "BBDC 2026 — Detection of Age-Related Diseases",
+        "description": "Bremen Big Data Challenge 2026: winning solution (1st place, March 2026). Machine learning pipeline for age-related disease detection from multimodal data.",
+        "tags": [
+            "Machine Learning",
+            "Healthcare",
+            "Challenge"
+        ],
+        "links": [
+            {
+                "type": "github",
+                "url": "https://github.com/amirrezaalasti/BBDC2026-Detection-of-Age-Related-Diseases"
+            },
+            {
+                "type": "award",
+                "url": "https://bbdc.csl.uni-bremen.de/wp-content/uploads/elementor/thumbs/StudentTrack_1stPlace-scaled-roemm2thkhqxlhjlzjhaw9iwduepbnzr35jhd642hs.jpg"
+            }
+        ]
+    },
+    {
+        "title": "ORKG Atlas",
+        "description": "Neuro-symbolic dashboard for exploring Open Research Knowledge Graph (ORKG) templates. Demo built around the AIKG-SD 2026 summer school.",
+        "tags": [
+            "Knowledge Graphs",
+            "ORKG",
+            "Dashboard"
+        ],
+        "links": [
+            {
+                "type": "github",
+                "url": "https://github.com/amirrezaalasti/ORKG-Atlas"
+            },
+            {
+                "type": "website",
+                "url": "https://orkg-atlas.vercel.app"
+            }
+        ]
+    },
+    {
         "title": "LLM-Guided Curriculum RL (Blackjack)",
-        "description": "Research framework for LLM-guided curriculum learning in multi-agent RL (Blackjack). Code for the DAI 2025 oral paper.",
+        "description": "Research framework for LLM-guided curriculum learning in multi-agent reinforcement learning (Blackjack). Code for the DAI 2025 oral paper.",
         "tags": [
             "Reinforcement Learning",
             "LLM",
@@ -60,7 +90,7 @@
         "links": [
             {
                 "type": "paper",
-                "url": "https://arxiv.org/pdf/2604.00076"
+                "url": "https://arxiv.org/abs/2604.00076"
             },
             {
                 "type": "github",
@@ -70,11 +100,11 @@
     },
     {
         "title": "NLP4RE ID Card Processor",
-        "description": "Extract structured JSON from NLP4RE PDF ID cards and prepare data for the Open Research Knowledge Graph (ORKG).",
+        "description": "Automation pipeline that turns NLP4RE PDF ID cards into structured data in the Open Research Knowledge Graph (ORKG) to answer competency questions over the knowledge-graph data.",
         "tags": [
             "NLP",
             "ORKG",
-            "PDF",
+            "Knowledge Graphs",
             "Research"
         ],
         "links": [
@@ -85,6 +115,41 @@
             {
                 "type": "github",
                 "url": "https://github.com/amirrezaalasti/NLP4RE-IDCard-Processor"
+            }
+        ]
+    },
+    {
+        "title": "OntoAligner",
+        "description": "A comprehensive, modular and robust Python toolkit for ontology alignment. Best Resource Paper Award at ESWC 2025.",
+        "tags": [
+            "Ontology",
+            "AI",
+            "Python",
+            "Toolkit"
+        ],
+        "links": [
+            {
+                "type": "github",
+                "url": "https://github.com/sciknoworg/OntoAligner"
+            }
+        ]
+    },
+    {
+        "title": "TIB AIssistant",
+        "description": "LLM-based assistant that supports researchers across the entire research and writing process with reliable, source-grounded answers.",
+        "tags": [
+            "AI",
+            "LLM",
+            "Assistant"
+        ],
+        "links": [
+            {
+                "type": "paper",
+                "url": "https://arxiv.org/abs/2512.16447"
+            },
+            {
+                "type": "website",
+                "url": "https://aissistant.tib.eu/"
             }
         ]
     },
@@ -104,47 +169,17 @@
         ]
     },
     {
-        "title": "OntoAligner",
-        "description": "A comprehensive modular and robust Python toolkit for ontology alignment.",
-        "tags": [
-            "Ontology",
-            "AI",
-            "Python",
-            "Toolkit"
-        ],
-        "links": [
-            {
-                "type": "github",
-                "url": "https://github.com/sciknoworg/OntoAligner"
-            }
-        ]
-    },
-    {
-        "title": "IMap",
-        "description": "Developed 'IMap', an AI-driven optimization system which was also my Bachelor's thesis subject. Implemented shelf object detection systems, built a PWA POS system, and enhanced existing ERP systems.",
+        "title": "IMap — Route Optimization",
+        "description": "Bachelor's thesis (grade 1.0) at Samian Soft: optimized visitor and freight distribution by combining routing algorithms (VROOM) with clustering methods, for shorter routes and higher efficiency.",
         "tags": [
             "AI",
             "Optimization",
             "Thesis"
         ],
-        "links": []
-    },
-    {
-        "title": "TIB AIssistant",
-        "description": "AI assistant for researchers developed at TIB.",
-        "tags": [
-            "AI",
-            "LLM",
-            "Assistant"
-        ],
         "links": [
             {
-                "type": "paper",
-                "url": "https://arxiv.org/pdf/2512.16447"
-            },
-            {
-                "type": "website",
-                "url": "https://gitlab.com/TIBHannover/orkg/tib-aissistant/web-app"
+                "type": "github",
+                "url": "https://github.com/vroom-project/vroom"
             }
         ]
     },

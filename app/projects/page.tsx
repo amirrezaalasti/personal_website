@@ -36,9 +36,13 @@ export default function Projects() {
                 <div key={index} className="glass-card rounded-xl p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                   <div className="min-w-0 flex-1">
                     <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">{pub.title}</h3>
+                    {pub.authors && (
+                      <div className="text-gray-700 dark:text-gray-300 text-sm font-medium mb-1">{pub.authors}</div>
+                    )}
                     <div className="text-gray-800 dark:text-gray-400 text-sm font-medium leading-relaxed">{pub.venue} &middot; {pub.year}</div>
                   </div>
                   <div className="flex flex-wrap gap-2 shrink-0">
+                    {pub.link && (
                     <a
                       href={pub.link}
                       target="_blank"
@@ -47,6 +51,7 @@ export default function Projects() {
                     >
                       {"linkLabel" in pub && pub.linkLabel ? pub.linkLabel : "View Paper"}
                     </a>
+                    )}
                     {"extraLinks" in pub &&
                       Array.isArray(pub.extraLinks) &&
                       pub.extraLinks.map((extra: { label: string; url: string }, i: number) => (

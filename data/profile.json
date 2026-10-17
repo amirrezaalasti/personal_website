@@ -1,62 +1,104 @@
 {
     "name": "Amirreza Alasti",
-    "headline": "AI Researcher | Master Student in Artificial Intelligence @ Leibniz University Hannover | Full Stack Developer",
-    "about": "With a strong foundation in Machine Learning, Computer Vision, Embedded Systems, Reinforcement Learning, and Data Mining, I transitioned my focus last year to a new trajectory as an Artificial Intelligence Engineer and Data Scientist. This shift was inspired by my participation in courses covering Data Science and Machine Learning. The multidisciplinary nature of these fields continues to captivate my interest, driving my pursuit of excellence in the realms of Artificial Intelligence and Data Science.",
-    "location": "Hannover, Lower Saxony, Germany",
+    "headline": "AI Engineer · Agentic Systems · LLM Agents — incoming Ph.D. researcher at the L3S Research Center",
+    "about": "AI Engineer focused on agentic LLM systems, with an M.Sc. in Computer Engineering from Leibniz University Hannover (overall grade 1.0, top of the German scale). I work from architecture to deployment: context engineering, knowledge-graph agent memory, cost-aware model routing, guardrails with human-in-the-loop, and CI/CD on Microsoft Azure and Microsoft Foundry. At Volkswagen I built a web agent for multi-step workflows that reaches up to 95.9% strict success rate. First author at CIKM 2026 and DAI 2025; starting a Ph.D. on agentic AI systems at the L3S Research Center in December 2026.",
+    "location": "Hannover, Germany",
+    "email": "amirrezaalasti@gmail.com",
     "socials": {
         "linkedin": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/",
         "github": "https://github.com/amirrezaalasti",
         "scholar": "https://scholar.google.com/citations?user=cEH7bAgAAAAJ&hl=en"
     },
-    "cv": "/Amirreza-Alasti-Lebenslauf-Mai-VW-PhD-RL.docx.pdf",
+    "cv": {
+        "en": "/Amirreza-Alasti-CV-EN.pdf",
+        "de": "/Amirreza-Alasti-CV.pdf"
+    },
     "experience": [
         {
-            "title": "Data Scientist",
-            "company": "Sonova Group",
-            "type": "Internship",
-            "period": "Oct 2025 - Present",
-            "location": "Lower Saxony, Germany",
-            "description": "Working as a Data Scientist intern, applying advanced machine learning techniques to real-world data challenges in the hearing care industry."
+            "title": "Master's Thesis Student – LLM Agents",
+            "company": "Volkswagen AG",
+            "type": "Master's Thesis",
+            "period": "Apr 2026 - Oct 2026",
+            "location": "Wolfsburg, Germany",
+            "description": "Designed and built an LLM web agent for multi-step workflows using agentic context engineering and selective multimodal reasoning, reaching a strict success rate of 69.7% to 95.9% across multiple benchmarks.",
+            "highlights": [
+                "Context engineering: structured DOM preprocessing as the agent's context foundation.",
+                "Agent memory: knowledge-graph architecture for sequential states in long-running tasks.",
+                "Cost-aware model routing: compute-heavy vision-language models are invoked only when pages are ambiguous or the system state is uncertain.",
+                "Guardrails & human-in-the-loop: a validation layer combining model confidence with rule-based safety criteria; critical actions run only after human approval.",
+                "Deployment: CI/CD production pipelines for MCP servers and software on Microsoft Azure and Microsoft Foundry."
+            ],
+            "url": "https://repo.uni-hannover.de/bitstreams/0074b7f3-f72a-4835-9b94-e78d06717897/download",
+            "urlLabel": "Thesis"
         },
         {
-            "title": "Student Assistant",
-            "company": "TIB – Leibniz-Informationszentrum Technik und Naturwissenschaften",
+            "title": "Intern – AI-Based Speech Signal Processing",
+            "company": "Sonova",
+            "type": "Internship",
+            "period": "Oct 2025 - Mar 2026",
+            "location": "Hannover, Germany",
+            "description": "Bandwidth extension of occluded in-ear speech signals (earbuds, headbands) via neural reconstruction.",
+            "highlights": [
+                "Curated and recorded a custom speech dataset; developed data augmentation strategies for different noise sources.",
+                "Implemented, trained and compared real-time-capable models with PyTorch, Librosa and SciPy."
+            ]
+        },
+        {
+            "title": "Student Research Assistant – AI Engineering & Research Software",
+            "company": "TIB – Data Science & Digital Libraries Research Group (IDaS)",
             "type": "Part-time",
             "period": "Nov 2024 - Present",
-            "location": "Hannover, Lower Saxony, Germany",
-            "description": "Studentische Hilfskraft bei IDaS – Data Science and Digital Libraries. Key contributions include developing the 'TIB AIssistant', an AI-powered assistant for researchers, and leading the development of 'EmpiRE Compass', an Open Source Research Impact Dashboard. I also contributed to 'OntoAligner', an ontology alignment library, and implemented the 'LLM4Synthesis' project codebase."
+            "location": "Hannover, Germany",
+            "description": "AI engineering and research software at TIB – Leibniz Information Centre for Science and Technology.",
+            "highlights": [
+                "TIB AIssistant: co-developed an LLM-based assistant that supports researchers across the entire research and writing process with reliable, source-grounded answers.",
+                "OntoAligner: contributed to development and documentation of a Python library for ontology alignment (Best Resource Paper Award, ESWC 2025).",
+                "NLP4RE: automation pipeline converting NLP4RE ID cards into the Open Research Knowledge Graph (ORKG) to answer competency questions over the knowledge-graph data.",
+                "EmpiRE-Compass: led a team of 5 students building a neuro-symbolic dashboard for analyzing research knowledge (Best Posters & Tools Award, REFSQ 2026)."
+            ]
+        },
+        {
+            "title": "Software Engineer & Data Science Researcher",
+            "company": "Samian Soft",
+            "type": "Full-time",
+            "period": "Apr 2022 - Jul 2024",
+            "location": "Mashhad, Iran",
+            "description": "Built AI-driven automation for process management in ERP and CRM systems (React, Next.js, .NET).",
+            "highlights": [
+                "Lead developer of point-of-sale (POS) software as progressive web apps (PWA).",
+                "Bachelor's thesis (grade 1.0): optimized visitor and freight distribution by combining routing algorithms (VROOM) with clustering methods for shorter routes and higher efficiency.",
+                "Coordinated AI thesis projects with the university; mentored interns."
+            ]
         },
         {
             "title": "Teacher",
             "company": "i3center",
             "type": "Part-time",
             "period": "Dec 2023 - Aug 2024",
-            "location": "Mashhad, Razavi Khorasan, Iran",
-            "description": "Mentored over 100 students in Machine Learning, Deep Learning, Data Analysis, and Software Engineering. I led interactive workshops, trained students in end-to-end project development, and organized comprehensive exams to assess their progress."
-        },
-        {
-            "title": "Software & AI Engineer",
-            "company": "SamianSoft",
-            "type": "Full-time",
-            "period": "Jul 2022 - Jul 2024",
-            "location": "Mashhad, Razavi Khorasan, Iran",
-            "description": "Developed 'IMap', an AI-driven optimization system which was also my Bachelor's thesis subject. Implemented shelf object detection systems, built a PWA POS system, and enhanced existing ERP systems. I also played a key role in mentoring interns and facilitating university-company collaborations."
+            "location": "Mashhad, Iran",
+            "description": "Mentored over 100 students in Machine Learning, Deep Learning, Data Analysis, and Software Engineering. Led interactive workshops, trained students in end-to-end project development, and organized comprehensive exams to assess their progress."
         }
     ],
     "education": [
         {
-            "school": "Leibniz Universität Hannover",
-            "degree": "Master's degree, Computer Engineering",
-            "period": "Oct 2024 - Present",
-            "grade": "1.0",
-            "description": "Specializing in Artificial Intelligence. Active in research projects involving Computer Vision and Medical Applications."
+            "school": "L3S Research Center, Leibniz University Hannover",
+            "degree": "Ph.D. – Agentic AI Systems",
+            "period": "Starting Dec 2026",
+            "description": "Research on agentic AI systems and their foundational methods, from training agents to representation learning with JEPA (Joint-Embedding Predictive Architectures). SciJEPA: JEPA embeddings for scientific knowledge graphs; supervised by Prof. Dr. Sören Auer."
+        },
+        {
+            "school": "Leibniz University Hannover",
+            "degree": "M.Sc. Computer Engineering",
+            "period": "Oct 2024 - Oct 2026",
+            "grade": "1.0 (overall)",
+            "description": "Thesis: Supporting Multi-Step Workflows with LLM-Based Web Automation using Agentic Context Engineering and Selective Multimodal Reasoning, in cooperation with Volkswagen AG."
         },
         {
             "school": "Ferdowsi University of Mashhad",
-            "degree": "Bachelor's degree, Computer Engineering",
+            "degree": "B.Sc. Computer Engineering",
             "period": "Sep 2019 - Feb 2024",
-            "grade": "17.06/20 (Last two years: 19.36/20)",
-            "description": "Focused on Software Engineering and AI. Thesis: IMap - AI-driven optimization system."
+            "grade": "1.8 (German scale) · final two years 1.2",
+            "description": "Teaching Assistant for six B.Sc. courses, including Artificial Intelligence, Databases and Software Engineering. Bachelor's thesis (grade 1.0) on route optimization with VROOM and clustering."
         },
         {
             "school": "Technical and Vocational University",
@@ -64,81 +106,116 @@
             "grade": "84.6"
         }
     ],
-    "skills": [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Data Science",
-        "Computer Vision",
-        "Deep Learning",
-        "Full Stack Development",
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "Python",
-        "SQL",
-        "Git",
-        "Embedded Systems",
-        "Reinforcement Learning",
-        "Data Mining",
-        "Problem Solving"
+    "skillGroups": [
+        {
+            "group": "Agentic Systems",
+            "items": ["LangGraph", "AutoGen", "MCP", "A2A", "ACP", "Multi-agent workflows", "Tool use", "Context engineering", "Agent memory (knowledge graphs)", "Guardrails & human-in-the-loop"]
+        },
+        {
+            "group": "LLM Engineering",
+            "items": ["RAG", "Vision-language models", "Web agents", "Model routing", "Evaluation & benchmarking"]
+        },
+        {
+            "group": "Machine Learning",
+            "items": ["PyTorch", "TensorFlow", "PEFT", "Quantization & distillation", "Distributed training & inference", "Reinforcement / curriculum learning", "Time series", "Audio & signal processing (Librosa, SciPy)"]
+        },
+        {
+            "group": "Cloud & DevOps",
+            "items": ["Microsoft Azure", "Microsoft Foundry", "Google Cloud Platform", "Docker", "CI/CD", "Git", "Linux"]
+        },
+        {
+            "group": "Software & Data",
+            "items": ["Python", "React", "Next.js", ".NET", "SQL & NoSQL", "SPARQL", "Ontologies", "ORKG"]
+        }
     ],
     "languages": [
         {
             "language": "English",
-            "proficiency": "Full professional proficiency"
-        },
-        {
-            "language": "Persian",
-            "proficiency": "Native or bilingual proficiency"
+            "proficiency": "Fluent (C1, TOEFL iBT 106)"
         },
         {
             "language": "German",
-            "proficiency": "Full professional proficiency"
+            "proficiency": "Fluent (C1, telc)",
+            "url": "https://results.telc.net/certificate/b95068c6-f48e-41eb-b46d-ce37128d8bfe/f72444bf-9f34-4060-a6e7-fd540a362eab/4072c6be-3659-4c5a-8b42-e78eb577128b"
+        },
+        {
+            "language": "Persian",
+            "proficiency": "Native"
         }
     ],
     "awards": [
         {
-            "title": "Dean's List",
-            "issuer": "Faculty of Electrical Engineering and Computer Science (FEI), Leibniz Universität Hannover",
-            "date": "Studienjahr 2025",
-            "description": "Recognized among the top-performing students in Informatics for study year 2025. The Dean's List honors excellent grades and steady progress in the standard curriculum; recipients are celebrated at an annual faculty ceremony.",
-            "url": "https://www.fei.uni-hannover.de/aktuelles/deans-list-auszeichnung",
-            "imageUrl": "https://www.fei.uni-hannover.de/fileadmin/fei/Bilder/Deans_List/Dean_s_List_2025/0_Gruppenbild.jpeg"
-        },
-        {
-            "title": "Deutschlandstipendium",
-            "issuer": "Leibniz Universität Hannover",
-            "date": "2025",
-            "description": "Awarded the Deutschlandstipendium scholarship for outstanding academic achievement and social commitment."
-        },
-        {
             "title": "1st Place — Bremen Big Data Challenge (BBDC) 2026",
             "issuer": "CSL, Universität Bremen · Presented by JAAI",
             "date": "Mar 2026",
-            "description": "Won first place at the Bremen Big Data Challenge 2026 with a machine learning pipeline for age-related disease detection from multimodal data.",
+            "description": "Won first place at the Bremen Big Data Challenge 2026 with a machine learning pipeline for the detection of age-related diseases from multimodal data.",
             "imageUrl": "https://bbdc.csl.uni-bremen.de/wp-content/uploads/elementor/thumbs/StudentTrack_1stPlace-scaled-roemm2thkhqxlhjlzjhaw9iwduepbnzr35jhd642hs.jpg",
-            "url": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/overlay/Honor/1090832257/treasury/?profileId=ACoAADDXabABVjIzcvJGHWfjOeN_hqDtEqO_YL0&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_media_list%3BOuGBtGUBQUi0yX4%2BhpEV2A%3D%3D",
-            "urlLabel": "Certificate"
+            "url": "https://github.com/amirrezaalasti/BBDC2026-Detection-of-Age-Related-Diseases",
+            "urlLabel": "Solution on GitHub"
+        },
+        {
+            "title": "Best Posters & Tools Award — REFSQ 2026",
+            "issuer": "32nd International Working Conference on Requirements Engineering: Foundations for Software Quality",
+            "date": "2026",
+            "description": "Awarded for EmpiRE-Compass, a neuro-symbolic dashboard for sustainable and dynamic knowledge exploration, synthesis, and reuse.",
+            "url": "https://www.linkedin.com/in/amirreza-alasti-61450b1aa/overlay/Honor/1006972204/treasury/?profileId=ACoAADDXabABVjIzcvJGHWfjOeN_hqDtEqO_YL0&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BHEGFNQ4CTI2QzeDRuigpAg%3D%3D",
+            "urlLabel": "Award"
+        },
+        {
+            "title": "Best Resource Paper Award — ESWC 2025",
+            "issuer": "Extended Semantic Web Conference",
+            "date": "2025",
+            "description": "Awarded for OntoAligner, a comprehensive modular and robust Python toolkit for ontology alignment.",
+            "url": "https://github.com/sciknoworg/OntoAligner",
+            "urlLabel": "OntoAligner"
+        },
+        {
+            "title": "Deutschlandstipendium",
+            "issuer": "Leibniz University Hannover",
+            "date": "2025",
+            "description": "German national merit scholarship for outstanding academic achievement and social commitment."
+        },
+        {
+            "title": "Dean's List",
+            "issuer": "Faculty of Electrical Engineering and Computer Science (FEI), Leibniz University Hannover",
+            "date": "Study year 2025",
+            "description": "Recognized among the top-performing students in Informatics for study year 2025. The Dean's List honors excellent grades and steady progress in the standard curriculum; recipients are celebrated at an annual faculty ceremony.",
+            "url": "https://www.fei.uni-hannover.de/aktuelles/deans-list-auszeichnung",
+            "imageUrl": "https://www.fei.uni-hannover.de/fileadmin/fei/Bilder/Deans_List/Dean_s_List_2025/0_Gruppenbild.jpeg"
         }
     ],
     "volunteering": [
         {
-            "role": "Executive Committee Member",
-            "organization": "International Conference on Computer and Knowledge Engineering (ICCKE)",
-            "date": "Nov 2023",
-            "description": "Held on Ferdowsi University of Mashhad."
+            "role": "Area Chair (Meta-Reviewer)",
+            "organization": "International Conference on Distributed Artificial Intelligence (DAI 2026)",
+            "date": "2026",
+            "description": "Area chair and meta-reviewer on the DAI 2026 program committee.",
+            "url": "https://www.adai.ai/dai/2026/program-committee.html"
+        },
+        {
+            "role": "Participant",
+            "organization": "Summer School AI and Knowledge Graphs for Scholarly Data (AIKG-SD 2026)",
+            "date": "2026",
+            "description": "Summer school participant in Lüneburg, alongside building ORKG Atlas, a neuro-symbolic dashboard for ORKG templates (demo).",
+            "url": "https://sites.google.com/view/aikg-sd-2026/home"
         },
         {
             "role": "Member",
             "organization": "AI Grid",
             "date": "2025",
-            "description": "Member at AI Grid."
+            "description": "Member of the AI Grid, an early-career AI network."
         },
         {
-            "role": "Volunteer",
-            "organization": "WeAreDevelopers",
+            "role": "Stage Staff",
+            "organization": "WeAreDevelopers World Congress",
             "date": "2025",
-            "description": "Volunteered at WeAreDevelopers World Congress, assisting with event organization and attendee support."
+            "description": "Stage staff at the WeAreDevelopers World Congress, Berlin 2025."
+        },
+        {
+            "role": "Executive Committee Member",
+            "organization": "International Conference on Computer and Knowledge Engineering (ICCKE)",
+            "date": "Nov 2023",
+            "description": "Held at Ferdowsi University of Mashhad."
         }
     ]
 }

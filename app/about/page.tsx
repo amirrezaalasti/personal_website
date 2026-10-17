@@ -50,8 +50,28 @@ export default function About() {
                       <h3 className="text-xl font-bold text-black dark:text-white">{job.title}</h3>
                       <span className="text-sm text-gray-700 dark:text-gray-400 bg-black/5 dark:bg-white/5 px-3 py-1 rounded-full font-medium">{job.period}</span>
                     </div>
-                    <div className="text-blue-600 dark:text-blue-400 font-medium mb-4">{job.company} &middot; {job.type}</div>
+                    <div className="text-blue-600 dark:text-blue-400 font-medium mb-4">
+                      {job.company} &middot; {job.type} &middot; {job.location}
+                    </div>
                     <p className="text-gray-700 dark:text-gray-400 text-sm leading-relaxed font-medium">{job.description}</p>
+                    {"highlights" in job && Array.isArray(job.highlights) && (
+                      <ul className="mt-3 space-y-1.5 list-disc pl-5 text-gray-700 dark:text-gray-400 text-sm leading-relaxed font-medium marker:text-blue-500">
+                        {job.highlights.map((h: string, i: number) => (
+                          <li key={i}>{h}</li>
+                        ))}
+                      </ul>
+                    )}
+                    {"url" in job && typeof job.url === "string" && (
+                      <a
+                        href={job.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 mt-4 text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
+                      >
+                        {"urlLabel" in job && typeof job.urlLabel === "string" ? job.urlLabel : "Link"}
+                        <ExternalLink className="w-4 h-4 shrink-0" aria-hidden />
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>
@@ -117,10 +137,17 @@ export default function About() {
                   <div key={index} className="glass-card rounded-xl p-6">
                     <div className="flex flex-col md:flex-row md:items-center justify-between mb-2">
                       <h3 className="text-xl font-bold text-black dark:text-white">{edu.school}</h3>
-                      <span className="text-sm text-gray-700 dark:text-gray-400 bg-black/5 dark:bg-white/5 px-3 py-1 rounded-full font-medium">{edu.period}</span>
+                      {"period" in edu && edu.period && (
+                        <span className="text-sm text-gray-700 dark:text-gray-400 bg-black/5 dark:bg-white/5 px-3 py-1 rounded-full font-medium">{edu.period}</span>
+                      )}
                     </div>
                     <div className="text-purple-600 dark:text-purple-400 font-medium mb-2">{edu.degree}</div>
-                    {edu.grade && <div className="text-sm text-gray-700 dark:text-gray-500 font-medium">Grade: {edu.grade}</div>}
+                    {"grade" in edu && edu.grade && (
+                      <div className="text-sm text-gray-700 dark:text-gray-500 font-medium">Grade: {edu.grade}</div>
+                    )}
+                    {"description" in edu && edu.description && (
+                      <p className="mt-2 text-gray-700 dark:text-gray-400 text-sm leading-relaxed font-medium">{edu.description}</p>
+                    )}
                   </div>
                 ))}
               </div>
@@ -132,14 +159,19 @@ export default function About() {
             <div className="flex items-center gap-3 text-2xl font-bold text-gray-900 dark:text-gray-100">
               <Code className="text-green-600 dark:text-green-400" /> Skills
             </div>
-            <div className="glass rounded-2xl p-8">
-              <div className="flex flex-wrap gap-3">
-                {profile.skills.map((skill, index) => (
-                  <span key={index} className="px-4 py-2 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-gray-900 dark:text-gray-300 hover:bg-black/10 dark:hover:bg-white/10 hover:text-black dark:hover:text-white transition-colors cursor-default font-medium">
-                    {skill}
-                  </span>
-                ))}
-              </div>
+            <div className="glass rounded-2xl p-8 space-y-6">
+              {profile.skillGroups.map((group) => (
+                <div key={group.group}>
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-green-700 dark:text-green-400 mb-3">{group.group}</h3>
+                  <div className="flex flex-wrap gap-2.5">
+                    {group.items.map((skill) => (
+                      <span key={skill} className="px-3.5 py-1.5 rounded-lg bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 text-sm text-gray-900 dark:text-gray-300 hover:bg-black/10 dark:hover:bg-white/10 hover:text-black dark:hover:text-white transition-colors cursor-default font-medium">
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </section>
 
@@ -154,6 +186,11 @@ export default function About() {
                   <div key={index} className="flex flex-col">
                     <span className="text-lg font-bold text-gray-900 dark:text-white">{lang.language}</span>
                     <span className="text-sm text-gray-700 dark:text-gray-400">{lang.proficiency}</span>
+                    {"url" in lang && typeof lang.url === "string" && (
+                      <a href={lang.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 mt-1 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline">
+                        Certificate <ExternalLink className="w-3 h-3" aria-hidden />
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>
@@ -178,7 +215,7 @@ export default function About() {
                     <div className="relative mt-4 w-full max-w-2xl aspect-video rounded-xl overflow-hidden border border-black/10 dark:border-white/10">
                       <Image
                         src={award.imageUrl}
-                        alt={`${award.title} — ceremony group photo (FEI / LUH)`}
+                        alt={award.title}
                         fill
                         className="object-cover"
                         unoptimized
@@ -194,7 +231,7 @@ export default function About() {
                     >
                       {"urlLabel" in award && typeof award.urlLabel === "string"
                         ? award.urlLabel
-                        : "Faculty announcement"}
+                        : "Announcement"}
                       <ExternalLink className="w-4 h-4 shrink-0" aria-hidden />
                     </a>
                   )}
@@ -206,7 +243,7 @@ export default function About() {
           {/* Volunteering Section */}
           <section className="space-y-8">
             <div className="flex items-center gap-3 text-2xl font-bold text-gray-900 dark:text-gray-100">
-              <Heart className="text-red-600 dark:text-red-400" /> Volunteering
+              <Heart className="text-red-600 dark:text-red-400" /> Activities &amp; Service
             </div>
             <div className="space-y-6">
               {profile.volunteering.map((vol, index) => (
@@ -217,6 +254,11 @@ export default function About() {
                   </div>
                   <div className="text-red-600 dark:text-red-400 font-medium mb-2">{vol.organization}</div>
                   <p className="text-gray-700 dark:text-gray-400 text-sm leading-relaxed font-medium">{vol.description}</p>
+                  {"url" in vol && typeof vol.url === "string" && (
+                    <a href={vol.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-3 text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline">
+                      Website <ExternalLink className="w-4 h-4 shrink-0" aria-hidden />
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

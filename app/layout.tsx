@@ -6,8 +6,9 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Amirreza Alasti | AI Researcher & Full Stack Developer",
-  description: "Portfolio of Amirreza Alasti, AI Researcher and Full Stack Developer.",
+  title: "Amirreza Alasti | AI Engineer · Agentic Systems · LLM Agents",
+  description:
+    "Portfolio of Amirreza Alasti: AI Engineer focused on agentic LLM systems, M.Sc. Computer Engineering (1.0) from Leibniz University Hannover, incoming Ph.D. researcher at the L3S Research Center.",
   verification: {
     google: "HMFW3O-QOxy3BShl0tZ96OSKEqWylnbRUinncGLwA-s",
   },
