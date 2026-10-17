@@ -99,22 +99,3 @@
 .glass-card {
   @apply bg-white/95 text-gray-900 shadow-lg backdrop-blur-sm border border-black/[0.1] hover:bg-white dark:bg-card/30 dark:text-gray-100 dark:border-white/10 dark:hover:bg-card/40 transition-colors duration-300;
 }
-
-/* Construction-site stripe for the CV Tower penthouse card */
-.hazard-tape {
-  background: repeating-linear-gradient(-45deg, #fbbf24 0 12px, #0b1020 12px 24px);
-  background-size: 34px 34px;
-  animation: hazard-move 1.6s linear infinite;
-}
-
-@keyframes hazard-move {
-  to {
-    background-position: 34px 0;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hazard-tape {
-    animation: none;
-  }
-}

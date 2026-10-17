@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Building2, Download } from "lucide-react";
+import { ArrowRight, Download, Sparkles } from "lucide-react";
 import profile from "@/data/profile.json";
 import { assetUrl } from "@/lib/assetUrl";
 import heroPhoto from "../public/images/amirreza.jpeg";
@@ -67,10 +67,10 @@ export default function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8"
         >
           <Link
-            href="/tower"
+            href="/"
             className="group px-8 py-3 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all hover:scale-105 flex items-center gap-2"
           >
-            <Building2 size={18} aria-hidden /> Enter the CV Tower
+            <Sparkles size={18} aria-hidden /> Take the 3D journey
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-0.5" aria-hidden />
           </Link>
           <Link
