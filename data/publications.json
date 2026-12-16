@@ -1,12 +1,13 @@
 [
     {
-        "title": "WCI: The Web Context Interface",
+        "title": "WCI: The Web Context Interface for Agentic Web Automation",
         "authors": "A. Alasti, N. Ghandeharioun, O. Karras",
         "year": "2026",
         "short": "CIKM'26",
-        "venue": "ACM International Conference on Information and Knowledge Management (CIKM 2026) · Accepted",
-        "link": "",
-        "extraLinks": []
+        "venue": "ACM International Conference on Information and Knowledge Management (CIKM 2026), Rome · pp. 8832–8836",
+        "link": "https://doi.org/10.1145/3799682.3840197",
+        "extraLinks": [],
+        "linkLabel": "Paper"
     },
     {
         "title": "From PDFs to Structured and FAIR Knowledge: Organizing NLP4RE ID Cards in the Open Research Knowledge Graph",

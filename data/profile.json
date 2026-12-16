@@ -66,9 +66,11 @@
             "description": "Built AI-driven automation for process management in ERP and CRM systems (React, Next.js, .NET).",
             "highlights": [
                 "Lead developer of point-of-sale (POS) software as progressive web apps (PWA).",
-                "Bachelor's thesis (grade 1.0): optimized visitor and freight distribution by combining routing algorithms (VROOM) with clustering methods for shorter routes and higher efficiency.",
+                "Bachelor's thesis (grade 1.0): optimized visitor and freight distribution by combining routing algorithms (VROOM) with clustering methods for shorter routes and higher efficiency; deployed in the fleet-optimization product iMap.",
                 "Coordinated AI thesis projects with the university; mentored interns."
-            ]
+            ],
+            "url": "https://samiansoft.ir/en/our-products/imap-product/",
+            "urlLabel": "iMap (Bachelor's thesis)"
         },
         {
             "title": "Teacher",
